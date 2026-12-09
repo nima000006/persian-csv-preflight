@@ -4,7 +4,7 @@
 
 ## اجرا
 
-- **بدون نصب:** فایل `dist/Persian-CSV-Preflight.html` را در یک مرورگر به‌روز باز کنید. «امتحان با نمونه» را بزنید یا CSV خود را انتخاب کنید. ستون‌های شناسهٔ پیشنهادی را بازبینی و XLSX دریافت کنید.
+- **بدون نصب:** [دانلود دموی آفلاین (HTML)](https://github.com/nima000006/persian-csv-preflight/releases/download/v0.1.0/Persian-CSV-Preflight.html). فایل را ذخیره و در مرورگر به‌روز باز کنید. «امتحان با نمونه» را بزنید یا CSV خود را انتخاب کنید. ستون‌های شناسهٔ پیشنهادی را بازبینی و XLSX دریافت کنید. نیازی به نصب Node.js یا باز کردن ZIP نیست.
 - **برای توسعه:** Node.js 24+، سپس `npm ci`، `npm run typecheck`، `npm test` و `npm run build`. خروجی خودبسنده است و CDN ندارد.
 - **تست انتها به انتها:** پس از build، با Python دارای `playwright` و `openpyxl` اجرا کنید: `python browser_test.py`. در صورت نیاز متغیر `CHROMIUM_BIN` را به Chromium نصب‌شده بدهید؛ در غیر این صورت Playwright از نسخهٔ مدیریت‌شدهٔ خودش استفاده می‌کند.
 
